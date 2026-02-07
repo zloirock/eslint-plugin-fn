@@ -1,0 +1,9 @@
+npm-shrinkwrap.json
+package-lock.json
+yarn.lock
+node_modules/
+*.tmp
+*.log
+*.bak
+*.swp
+.*

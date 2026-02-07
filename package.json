@@ -1,0 +1,24 @@
+{
+  "name": "eslint-plugin-name",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Ensure that filenames match a convention",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zloirock/eslint-plugin-name.git"
+  },
+  "homepage": "https://github.com/zloirock/eslint-plugin-name",
+  "bugs": {
+    "url": "https://github.com/zloirock/eslint-plugin-name/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Denis Pushkarev",
+    "email": "zloirock@zloirock.ru",
+    "url": "http://zloirock.ru"
+  },
+  "main": "index.mjs",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
